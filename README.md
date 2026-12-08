@@ -81,3 +81,4 @@ Inclui uma categoria independente Simulation 2D, curso introdutório de três m�
 - Fontes: https://archive.robocup.info/Soccer/Simulation/2D/binaries/RoboCup/ ; https://www.rcss.dev/rc24/rc24-logsbins ; https://www.rcss.dev/rc25/rc25-logsbins ; https://github.com/rcsoccersim/RoboCup2026/releases/tag/RoboCup2026 . Para o acervo 2026, a licença declarada é CC BY-NC 4.0; demais acervos: ver termos da fonte. Pastas são referências, não contagens de executáveis individuais; alguns anos e fases não possuem indexação individual. Não há re-hospedagem dos binários, nem teste de download ou execução. Use ambiente isolado para executáveis de terceiros.
 - Testes: `python tests/materials.py` (Playwright/Chromium, harness em memória), além de `python tests/smoke.py` para regressão.
 # rinobot-prototipo
+# rinobot-prototipo
