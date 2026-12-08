@@ -82,3 +82,4 @@ Inclui uma categoria independente Simulation 2D, curso introdutório de três m�
 - Testes: `python tests/materials.py` (Playwright/Chromium, harness em memória), além de `python tests/smoke.py` para regressão.
 # rinobot-prototipo
 # rinobot-prototipo
+# rinobot-prototipo
